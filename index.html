@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurabank | Início</title>
+
+  <!-- Fonte Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- CSS Customizado Separado -->
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body class="bg-white text-neutral-900 antialiased">
+
+  <div class="min-h-screen flex flex-col lg:flex-row">
+
+    <!-- Menu Lateral Esquerdo -->
+    <aside class="w-full lg:w-64 sidebar-bg px-5 py-6 flex flex-col justify-between shrink-0">
+      <div>
+        <!-- Logo Aurabank -->
+        <div class="flex items-center gap-3 px-2 mb-8">
+          <svg class="w-9 h-9 text-black shrink-0" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2">
+            <ellipse cx="20" cy="20" rx="15" ry="6" transform="rotate(-35 20 20)" />
+            <ellipse cx="20" cy="20" rx="15" ry="6" transform="rotate(35 20 20)" />
+          </svg>
+          <span class="text-2xl font-bold tracking-tight text-black">Aurabank</span>
+        </div>
+
+        <!-- Links de Navegação -->
+        <nav class="flex lg:flex-col gap-2 overflow-x-auto pb-2 lg:pb-0">
+          <a href="#" class="nav-item active flex items-center gap-3.5 px-4 py-3 rounded-xl text-sm font-semibold text-neutral-900 whitespace-nowrap">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 10.5L12 3l9 7.5V20a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1v-9.5z" />
+            </svg>
+            <span>Início</span>
+          </a>
+
+          <a href="#" class="nav-item flex items-center gap-3.5 px-4 py-3 rounded-xl text-sm font-medium text-neutral-800 hover:bg-black/5 transition whitespace-nowrap">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <rect x="2" y="5" width="20" height="14" rx="2.5" />
+              <path d="M2 10h20M6 15h4" />
+            </svg>
+            <span>Cartões</span>
+          </a>
+
+          <a href="#" class="nav-item flex items-center gap-3.5 px-4 py-3 rounded-xl text-sm font-medium text-neutral-800 hover:bg-black/5 transition whitespace-nowrap">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M7 3h7l5 5v13a1 1 0 01-1 1H7a1 1 0 01-1-1V4a1 1 0 011-1z" />
+              <path stroke-linecap="round" d="M9 13h6M9 17h4" />
+            </svg>
+            <span>Extrato</span>
+          </a>
+
+          <a href="#" class="nav-item flex items-center gap-3.5 px-4 py-3 rounded-xl text-sm font-medium text-neutral-800 hover:bg-black/5 transition whitespace-nowrap">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M7 10h12l-3-3M17 14H5l3 3" />
+            </svg>
+            <span>Transferências</span>
+          </a>
+
+          <a href="#" class="nav-item flex items-center gap-3.5 px-4 py-3 rounded-xl text-sm font-medium text-neutral-800 hover:bg-black/5 transition whitespace-nowrap">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="9" />
+              <circle cx="12" cy="9.5" r="2.8" />
+              <path stroke-linecap="round" d="M7.5 18c1.1-2.2 2.7-3.2 4.5-3.2s3.4 1 4.5 3.2" />
+            </svg>
+            <span>Usuário</span>
+          </a>
+
+          <a href="#" class="nav-item flex items-center gap-3.5 px-4 py-3 rounded-xl text-sm font-medium text-neutral-800 hover:bg-black/5 transition whitespace-nowrap">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="3" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 01-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09a1.65 1.65 0 00-1-1.51 1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09a1.65 1.65 0 001.51-1 1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06a1.65 1.65 0 001.82.33H9a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06a1.65 1.65 0 00-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z" />
+            </svg>
+            <span>Configurações</span>
+          </a>
+        </nav>
+      </div>
+    </aside>
+
+    <!-- Conteúdo Principal -->
+    <main class="flex-1 p-6 sm:p-8 lg:px-10 lg:py-8 max-w-7xl mx-auto w-full">
+
+      <!-- Cabeçalho Superior -->
+      <header class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-7">
+        <div>
+          <h1 class="text-2xl sm:text-3xl font-bold text-black tracking-tight">Olá, Isabela Petacci.</h1>
+          <p class="text-sm text-neutral-700 mt-1">Que bom te ver por aqui!</p>
+        </div>
+
+        <!-- Barra de Busca + Ícones de Chat e Notificação -->
+        <div class="flex items-center gap-4">
+          <div class="relative flex-1 sm:w-64">
+            <svg class="w-4 h-4 text-neutral-500 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="11" cy="11" r="7" />
+              <path stroke-linecap="round" d="M20 20l-3.5-3.5" />
+            </svg>
+            <input
+              type="text"
+              placeholder="O que você procura?"
+              class="w-full bg-neutral-200/80 text-sm text-neutral-800 placeholder-neutral-500 rounded-full pl-10 pr-4 py-2 focus:outline-none focus:ring-2 focus:ring-emerald-600/40"
+            />
+          </div>
+
+          <!-- Ícone Suporte/Chat -->
+          <button type="button" aria-label="Mensagens" class="p-1.5 text-neutral-900 hover:opacity-75 transition">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 5h11a1 1 0 011 1v7a1 1 0 01-1 1H8l-4 3V6a1 1 0 011-1z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16 9h3a1 1 0 011 1v7l-3-2h-5a1 1 0 01-1-1v-1" />
+            </svg>
+          </button>
+
+          <!-- Ícone Sino com Notificação -->
+          <button type="button" aria-label="Notificações" class="relative p-1.5 text-neutral-900 hover:opacity-75 transition">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 17h5l-1.4-1.4A2 2 0 0118 14.2V11a6 6 0 10-12 0v3.2c0 .5-.2 1-.6 1.4L4 17h5m6 0a3 3 0 11-6 0" />
+            </svg>
+            <span class="w-2.5 h-2.5 bg-black rounded-full absolute top-1.5 right-1.5"></span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Grid Principal (Coluna Esquerda Larga + Coluna Direita) -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+        <!-- Coluna Esquerda (8 colunas no desktop) -->
+        <div class="lg:col-span-8 space-y-6">
+
+          <!-- Card Saldo Disponível -->
+          <section class="aura-border-card rounded-xl p-6 relative overflow-hidden bg-white">
+            <!-- Onda decorativa suave ao fundo -->
+            <svg class="wave-bg" viewBox="0 0 600 140" preserveAspectRatio="none">
+              <path d="M0,115 C90,115 120,75 200,85 C280,95 310,110 380,75 C450,40 520,65 600,30 L600,140 L0,140 Z" fill="#e6f2ee" />
+            </svg>
+
+            <div class="relative z-10">
+              <h2 class="text-base font-bold text-neutral-900">Saldo Disponível</h2>
+
+              <div class="flex items-center gap-4 my-3">
+                <p class="text-3xl sm:text-4xl font-bold text-black tracking-tight">R$ &nbsp;3.540,00</p>
+                <button type="button" aria-label="Ocultar saldo" class="text-neutral-800 hover:text-black transition">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z" />
+                    <circle cx="12" cy="12" r="3" />
+                  </svg>
+                </button>
+              </div>
+
+              <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs font-medium badge-mint text-neutral-900">
+                Saldo Atualizado
+                <svg class="w-3.5 h-3.5 text-neutral-800" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="9" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8.5 12.5l2.2 2.2 4.8-5" />
+                </svg>
+              </span>
+            </div>
+          </section>
+
+          <!-- Botões de Ação Rápida: PIX, TRANSFERIR, PAGAR -->
+          <section class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <button type="button" class="btn-aura-green rounded-lg py-3.5 px-5 flex items-center justify-center gap-3 text-white font-bold text-sm tracking-wide shadow-sm hover:opacity-95 transition">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <rect x="5" y="5" width="14" height="14" rx="2" transform="rotate(45 12 12)" />
+                <path d="M8.5 12h7M12 8.5v7" />
+              </svg>
+              <span>PIX</span>
+            </button>
+
+            <button type="button" class="btn-aura-green rounded-lg py-3.5 px-5 flex items-center justify-center gap-3 text-white font-bold text-sm tracking-wide shadow-sm hover:opacity-95 transition">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M7 9h11l-3-3M17 15H6l3 3" />
+              </svg>
+              <span>TRANSFERIR</span>
+            </button>
+
+            <button type="button" class="btn-aura-green rounded-lg py-3.5 px-5 flex items-center justify-center gap-3 text-white font-bold text-sm tracking-wide shadow-sm hover:opacity-95 transition">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h12l-2-2M20 17H8l2 2" />
+                <text x="10" y="15" font-size="9" fill="currentColor" stroke="none" font-weight="bold">$</text>
+              </svg>
+              <span>PAGAR</span>
+            </button>
+          </section>
+
+          <!-- Card Últimas Transações -->
+          <section class="aura-border-card rounded-xl p-6 bg-white">
+            <div class="flex items-center justify-between mb-5">
+              <h2 class="text-lg font-bold text-neutral-900">Últimas Transações</h2>
+              <a href="#" class="badge-mint hover:opacity-85 transition text-xs font-medium text-neutral-900 px-3.5 py-1.5 rounded-lg inline-flex items-center gap-2">
+                <span>Ver todas</span>
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-4-4l4 4-4 4" />
+                </svg>
+              </a>
+            </div>
+
+            <div class="divide-y divide-neutral-300">
+              <!-- Item 1: Petz -->
+              <div class="py-3.5 flex items-center justify-between gap-4">
+                <div class="flex items-center gap-3.5">
+                  <div class="w-8 h-8 flex items-center justify-center text-neutral-900">
+                    <!-- Ícone Patinha -->
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                      <circle cx="7" cy="9" r="1.5" />
+                      <circle cx="10.5" cy="6.5" r="1.5" />
+                      <circle cx="14.5" cy="6.5" r="1.5" />
+                      <circle cx="17.5" cy="9.5" r="1.5" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M8.5 16.5c0-2.2 1.8-3.8 3.8-3.8s3.8 1.6 3.8 3.8c0 1.4-1.2 2-3.8 2s-3.8-.6-3.8-2z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="text-sm font-semibold text-neutral-900">Petz</p>
+                    <p class="text-xs text-neutral-600">Pet-shop &bull; 13 de Outubro de 2026</p>
+                  </div>
+                </div>
+                <div class="text-sm font-medium text-neutral-900 tabular-nums">
+                  <span class="mr-3">R$</span><span>64,80</span>
+                </div>
+              </div>
+
+              <!-- Item 2: Academia SmartFit -->
+              <div class="py-3.5 flex items-center justify-between gap-4">
+                <div class="flex items-center gap-3.5">
+                  <div class="w-8 h-8 flex items-center justify-center text-neutral-900">
+                    <!-- Ícone Haltere -->
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" d="M6.5 6.5l11 11M4.5 8.5l4-4M15.5 19.5l4-4M3 10l3-3M18 17l3-3" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="text-sm font-semibold text-neutral-900">Academia SmartFit</p>
+                    <p class="text-xs text-neutral-600">Bem-estar &bull; 12 de Outubro de 2026</p>
+                  </div>
+                </div>
+                <div class="text-sm font-medium text-neutral-900 tabular-nums">
+                  <span class="mr-2">R$</span><span>129,90</span>
+                </div>
+              </div>
+
+              <!-- Item 3: Supermercado -->
+              <div class="py-3.5 flex items-center justify-between gap-4">
+                <div class="flex items-center gap-3.5">
+                  <div class="w-8 h-8 flex items-center justify-center text-neutral-900">
+                    <!-- Ícone Carrinho -->
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M3 4h2l2.4 10.5a1 1 0 001 .8h8.8a1 1 0 001-.8L20 7H6" />
+                      <circle cx="9" cy="19" r="1.5" />
+                      <circle cx="17" cy="19" r="1.5" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="text-sm font-semibold text-neutral-900">Supermercado</p>
+                    <p class="text-xs text-neutral-600">Alimentação &bull; 12 de Outubro de 2026</p>
+                  </div>
+                </div>
+                <div class="text-sm font-medium text-neutral-900 tabular-nums">
+                  <span class="mr-2">R$</span><span>178,80</span>
+                </div>
+              </div>
+
+              <!-- Item 4: Google Gemini -->
+              <div class="pt-3.5 flex items-center justify-between gap-4">
+                <div class="flex items-center gap-3.5">
+                  <div class="w-8 h-8 flex items-center justify-center text-neutral-900">
+                    <!-- Ícone Notebook -->
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                      <rect x="5" y="5" width="14" height="10" rx="1.5" />
+                      <path stroke-linecap="round" d="M3 18h18" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="text-sm font-semibold text-neutral-900">Google Gemini</p>
+                    <p class="text-xs text-neutral-600">Assinaturas &bull; 11 de Outubro de 2026</p>
+                  </div>
+                </div>
+                <div class="text-sm font-medium text-neutral-900 tabular-nums">
+                  <span class="mr-3">R$</span><span>24,99</span>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Coluna Direita (4 colunas no desktop) -->
+        <div class="lg:col-span-4 space-y-6">
+
+          <!-- Card Despesas do Mês -->
+          <section class="aura-border-card rounded-xl p-6 bg-white">
+            <h2 class="text-lg font-bold text-neutral-900 mb-6">Despesas do Mês</h2>
+
+            <div class="flex flex-col sm:flex-row lg:flex-col xl:flex-row items-center justify-between gap-6">
+              <!-- Gráfico Donut em CSS puro -->
+              <div class="donut-chart shrink-0">
+                <div class="donut-hole">
+                  <span class="text-xs font-bold text-neutral-900">R$ 1.245,00</span>
+                  <span class="text-[11px] text-neutral-500">Total Gasto</span>
+                </div>
+              </div>
+
+              <!-- Legenda das Categorias -->
+              <ul class="space-y-3 text-xs w-full">
+                <li class="flex items-start gap-2.5">
+                  <span class="w-2.5 h-2.5 rounded-full mt-0.5 shrink-0" style="background-color: #064e3b;"></span>
+                  <div>
+                    <p class="font-medium text-neutral-900">Alimentação</p>
+                    <p class="text-neutral-500">R$ 423,00</p>
+                  </div>
+                </li>
+
+                <li class="flex items-start gap-2.5">
+                  <span class="w-2.5 h-2.5 rounded-full mt-0.5 shrink-0" style="background-color: #10b981;"></span>
+                  <div>
+                    <p class="font-medium text-neutral-900">Compras</p>
+                    <p class="text-neutral-500">R$ 274,00</p>
+                  </div>
+                </li>
+
+                <li class="flex items-start gap-2.5">
+                  <span class="w-2.5 h-2.5 rounded-full mt-0.5 shrink-0" style="background-color: #0d9488;"></span>
+                  <div>
+                    <p class="font-medium text-neutral-900">Lazer</p>
+                    <p class="text-neutral-500">R$ 199,00</p>
+                  </div>
+                </li>
+
+                <li class="flex items-start gap-2.5">
+                  <span class="w-2.5 h-2.5 rounded-full mt-0.5 shrink-0" style="background-color: #86efac;"></span>
+                  <div>
+                    <p class="font-medium text-neutral-900">Bem-estar</p>
+                    <p class="text-neutral-500">R$ 149,00</p>
+                  </div>
+                </li>
+
+                <li class="flex items-start gap-2.5">
+                  <span class="w-2.5 h-2.5 rounded-full mt-0.5 shrink-0" style="background-color: #5eead4;"></span>
+                  <div>
+                    <p class="font-medium text-neutral-900">Pet-shop</p>
+                    <p class="text-neutral-500">R$ 200,00</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </section>
+
+          <!-- Card Resumo do Mês -->
+          <section class="aura-border-card rounded-xl p-6 bg-white">
+            <h2 class="text-lg font-bold text-neutral-900 mb-5">Resumo do Mês</h2>
+
+            <div class="space-y-4">
+              <!-- Receitas -->
+              <div class="flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                  <span class="w-8 h-8 rounded-full bg-green-500 text-white flex items-center justify-center">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 19V5m0 0l-5 5m5-5l5 5" />
+                    </svg>
+                  </span>
+                  <span class="text-sm font-medium text-neutral-900">Receitas</span>
+                </div>
+                <div class="text-sm font-medium text-neutral-900 tabular-nums">
+                  <span class="mr-2">R$</span><span>4.520,00</span>
+                </div>
+              </div>
+
+              <!-- Despesas -->
+              <div class="flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                  <span class="w-8 h-8 rounded-full bg-red-600 text-white flex items-center justify-center">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14m0 0l-5-5m5 5l5-5" />
+                    </svg>
+                  </span>
+                  <span class="text-sm font-medium text-neutral-900">Despesas</span>
+                </div>
+                <div class="text-sm font-medium text-neutral-900 tabular-nums">
+                  <span class="mr-2">R$</span><span>1.245,00</span>
+                </div>
+              </div>
+
+              <!-- Saldo final -->
+              <div class="flex items-center justify-between pt-1">
+                <div class="flex items-center gap-3">
+                  <span class="w-8 h-8 flex items-center justify-center text-neutral-900">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M4 7a2 2 0 012-2h12a1 1 0 011 1v3h-4a2 2 0 000 4h4v3a1 1 0 01-1 1H6a2 2 0 01-2-2V7z" />
+                      <circle cx="16" cy="11" r="1" fill="currentColor" />
+                    </svg>
+                  </span>
+                  <span class="text-sm font-medium text-neutral-900">Saldo final</span>
+                </div>
+                <div class="text-sm font-medium text-neutral-900 tabular-nums">
+                  <span class="mr-2">R$</span><span>3.540,00</span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+        </div>
+      </div>
+    </main>
+  </div>
+
+</body>
+</html>
